@@ -1,0 +1,10 @@
+test_cli (test_arl.Tests.test_cli) ... ok
+test_incomplete (test_arl.Tests.test_incomplete) ... ok
+test_mismatch (test_arl.Tests.test_mismatch) ... ok
+test_pair (test_arl.Tests.test_pair) ... ok
+test_unknown_history (test_arl.Tests.test_unknown_history) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.496s
+
+OK

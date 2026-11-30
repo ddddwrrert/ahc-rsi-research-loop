@@ -1,0 +1,13 @@
+# Research decision
+- Stage / iteration / task / run IDs:
+- Approved envelope and cumulative spend:
+- Facts with source anchors:
+- Contradictory evidence and missing data:
+- Competing hypotheses (include null/rational behavior):
+- Evidence grades and uncertainty:
+- Proposed change or experiment, falsifier, cost, alternative:
+- Expected measurable effect and possible harm:
+- Decision: proceed / revise / stop / request approval
+- Diagnosis cutoff reached? If yes, proceed to design; no additional diagnostics by default.
+- Actual commands, artifacts and hashes:
+- Next action and authorization status:

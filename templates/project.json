@@ -1,0 +1,21 @@
+{
+  "framework_root": "FILL_LOCAL_PATH",
+  "mode": "review",
+  "tasks": ["AHCXXX"],
+  "search_seeds": 50,
+  "candidate_budget": 100,
+  "diagnostic_pass_limit": 2,
+  "diagnostic_intervention_limit": 1,
+  "infrastructure_repair_limit": 1,
+  "max_iterations": 3,
+  "max_total_candidate_allocations": null,
+  "max_api_cost_usd": null,
+  "max_wall_hours": null,
+  "approved": false,
+  "allow_external_research": true,
+  "allow_extra_seeds": false,
+  "historical_target": "at least one designated task exceeds verified comparable historical best",
+  "framework_target": "positive weighted paired improvement above preregistered threshold with independent confirmation",
+  "practical_effect_threshold": 0.01,
+  "notes": "Fill limits and approve explicitly before live execution. Source remains read-only."
+}

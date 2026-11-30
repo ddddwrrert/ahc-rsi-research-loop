@@ -1,0 +1,29 @@
+{
+  "run_id": "replace-me",
+  "pair_id": "pair-01",
+  "arm": "original",
+  "task": "AHCXXX",
+  "framework_sha256": "replace-me",
+  "protocol": {
+    "baseline_sha256": "replace-me",
+    "baseline_receipt_sha256": "replace-me",
+    "input_set_sha256": "replace-me",
+    "evaluator_sha256": "replace-me",
+    "scoring_rule": "native official mean of 50 inputs",
+    "model_config_sha256": "replace-me",
+    "resource_policy_sha256": "replace-me",
+    "search_seeds": 50,
+    "candidate_budget": 100
+  },
+  "status": "incomplete",
+  "allocated": 0,
+  "verified_receipts": 0,
+  "baseline_score": null,
+  "best_verified_score": null,
+  "historical_best": null,
+  "historical_comparable": false,
+  "api_cost_usd": null,
+  "wall_seconds": null,
+  "evidence_path": "relative/path/to/verified/evidence",
+  "notes": "Change status to complete only after independent official receipt and source verification."
+}
